@@ -5,7 +5,6 @@
 ## Project Structure
 
 - `plan.md`: 企画書。作品の最上位方針。
-- `task.md`: 小説制作タスクリスト。
 - `AGENTS.md`: AIエージェント向け作業ルール。
 - `project/`: 制作憲法、文体、正史、制約。
 - `reference/`: 参照資料。既存資料はこの直下に保持し、追加整理は `raw/` と `notes/` を使う。
@@ -19,8 +18,12 @@
 
 ## Workflow
 
-1. `plan.md` と `project/canon.md` を確認する。
-2. 必要な `reference/` と `world/` を確認する。
-3. 本文を書く前に `mystery/` と `outline/` を更新する。
-4. 本文は `manuscript/draft_01/` に章単位で書く。
-5. 改稿時は `review/` のチェック結果を残す。
+このProjectは、ミステリー小説を行き当たりばったりに書かないため、設計ゲート制で進める。
+
+1. `project/workflow.md` で制作フェーズを確認する。
+2. `characters/` で主要人物と関係性を固める。
+3. `mystery/` で核となる事件、真相、証拠、伏線、ミスリードを固める。
+4. `world/` で年代、地理、医療、社会制度の考証を固める。
+5. `outline/` で全体プロット、章立て、シーンリストを固める。
+6. `project/design_gates.md` の全ゲートを満たしてから `manuscript/` の本文執筆に入る。
+7. 改稿時は `review/` のチェック結果を残す。

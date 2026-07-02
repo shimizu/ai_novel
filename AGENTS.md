@@ -5,8 +5,9 @@
 ## 最上位方針
 
 - `plan.md` の企画を最上位方針とする。
-- `task.md` のタスクを制作工程として扱う。
+- `project/workflow.md` の制作フローを必ず守る。
 - `project/canon.md` に書かれた内容を決定済み設定として扱う。
+- `project/design_gates.md` のチェックが完了するまで本文執筆に入らない。
 - 設定を変更した場合は、本文だけでなく関連する `project/`、`world/`、`characters/`、`mystery/`、`outline/` を更新する。
 
 ## 作品ルール
@@ -19,11 +20,11 @@
 
 ## 作業順
 
-1. `plan.md`、`task.md`、`project/canon.md` を読む。
-2. 関連する `reference/` と `world/` を確認する。
-3. 本文に入る前に `mystery/` と `outline/` を更新する。
-4. 本文を書く場合は `manuscript/draft_01/chNN.md` を使う。
-5. 変更後は `review/` の該当チェックを更新する。
+1. `plan.md`、`project/workflow.md`、`project/canon.md` を読む。
+2. 現在の制作フェーズを `project/design_gates.md` で確認する。
+3. 設計フェーズ中は `characters/`、`mystery/`、`world/`、`outline/` を更新する。
+4. すべての設計ゲートが完了するまで、本文ファイル `manuscript/draft_01/chNN.md` を新規作成しない。
+5. 本文執筆後は `review/` の該当チェックを更新する。
 
 ## ファイル運用
 
@@ -40,4 +41,5 @@
 - ナイチンゲールを現場捜査に出さない。
 - 史実確認なしに実在人物の関係性、年齢、所在地を断定しない。
 - 解決篇で初出の決定的証拠に頼らない。
+- 大枠設計が未完了の状態で試し書き、章本文、地の文の本執筆を始めない。
 - 既存資料や本文を理由なく移動、削除、改名しない。

@@ -15,8 +15,10 @@
 - 全体構成、章立て、シーン順を作る。
 - 各章に新しい問い、人物衝突、新証拠、章末の引きを入れる。
 - アーサーの正体開示まで姓を出さない構成を守る。
+- 本文執筆前に全章の証拠提示順を確定する。
 
 ## 出力先
 
 - `outline/chapter_outline.md`
 - `outline/scene_list.md`
+- `outline/plot_requirements.md`
