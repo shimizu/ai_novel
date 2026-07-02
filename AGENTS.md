@@ -26,6 +26,11 @@
 4. すべての設計ゲートが完了するまで、本文ファイル `manuscript/draft_01/chNN.md` を新規作成しない。
 5. 本文執筆後は `review/` の該当チェックを更新する。
 
+## 推奨Skill
+
+- 小説設計を対話で進める場合は `.agent/skills/novel-design-dialogue/SKILL.md` を使う。
+- Codex以外のAIには `aliases/novel-design-dialogue.md` を渡す。
+
 ## ファイル運用
 
 - `project/canon.md`: 決定済み設定のみを書く。

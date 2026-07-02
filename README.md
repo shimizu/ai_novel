@@ -15,6 +15,10 @@
 - `manuscript/`: 本文草稿と統合稿。
 - `review/`: 論理、考証、文体、ベータ読者向け確認。
 - `prompts/`: 役割別AIエージェント用プロンプト。
+- `.agent/skills/`: AIエージェント向けの共有Skill本体。
+- `.claude/skills/`, `.codex/skills/`, `.gemini/skills/`: 各AIツール向けのSkillプロキシ。
+- `aliases/`: Codex以外のAIでも使うためのSkill呼び出し文。
+- `.claude/commands/`: Claude系ツール向けのスラッシュコマンド。
 
 ## Workflow
 
@@ -27,3 +31,9 @@
 5. `outline/` で全体プロット、章立て、シーンリストを固める。
 6. `project/design_gates.md` の全ゲートを満たしてから `manuscript/` の本文執筆に入る。
 7. 改稿時は `review/` のチェック結果を残す。
+
+## AI Skill
+
+対話しながら小説設計を固める場合は、`.agent/skills/novel-design-dialogue/SKILL.md` を使う。
+
+Codex、Claude、Geminiでは、それぞれ `.codex/skills/novel-design-dialogue/SKILL.md`、`.claude/skills/novel-design-dialogue/SKILL.md`、`.gemini/skills/novel-design-dialogue/SKILL.md` のプロキシから共有Skillを参照する。その他のAIでは `aliases/novel-design-dialogue.md` を渡す。
