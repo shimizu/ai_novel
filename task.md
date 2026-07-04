@@ -170,5 +170,6 @@
 - [x] 第2章「閉じられた棺」(`manuscript/draft_01/ch02.md`)を執筆した(約6,200字。S004〜S006、証拠3点・伏線2点を配置)。
 - [x] 第3章「死者の番号」(`manuscript/draft_01/ch03.md`)を執筆した(約5,900字。S007〜S009、死後日付の「M. Hobbs」転送記録を配置)。
 - [x] `outline/chapter_outline.md` の第3章の引きを scene_list と整合させた(ナイチンゲールの読み替えは4章)。
-- [ ] 第4章以降の本文ファイル `manuscript/draft_01/chNN.md` を作成する。
+- [x] 第4章「小さな陸軍省」(`manuscript/draft_01/ch04.md`)を執筆した(約5,800字。S010〜S012、転調点「記録が死者を歩かせている」、署名略記の伏線、電報連絡の布石を配置)。
+- [ ] 第5章以降の本文ファイル `manuscript/draft_01/chNN.md` を作成する。
 - [ ] 本文執筆後に `review/` の該当チェックを更新する。
