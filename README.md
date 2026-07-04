@@ -35,4 +35,4 @@
 
 対話しながら小説設計を固める場合は、`.agent/skills/novel-design-dialogue/SKILL.md` を使う。
 
-Codex、Claude、Geminiでは、それぞれ `.codex/skills/novel-design-dialogue/SKILL.md`、`.claude/skills/novel-design-dialogue/SKILL.md`、`.gemini/skills/novel-design-dialogue/SKILL.md` のプロキシから共有Skillを参照する。その他のAIでは `aliases/novel-design-dialogue.md` を渡す。
+Codex、Claude、Geminiでは、それぞれ `.codex/skills/novel-design-dialogue/SKILL.md`、`.claude/skills/novel-design-dialogue/SKILL.md`、`.gemini/skills/novel-design-dialogue/SKILL.md` のプロキシから共有Skillを参照する。その他のAIには `.agent/skills/novel-design-dialogue/SKILL.md` を直接渡す。

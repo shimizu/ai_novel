@@ -23,13 +23,13 @@
 1. `plan.md`、`project/workflow.md`、`project/canon.md` を読む。
 2. 現在の制作フェーズを `project/design_gates.md` で確認する。
 3. 設計フェーズ中は `characters/`、`mystery/`、`world/`、`outline/` を更新する。
-4. すべての設計ゲートが完了するまで、本文ファイル `manuscript/draft_01/chNN.md` を新規作成しない。
+4. すべての設計ゲートが完了するまで、本文ファイル `manuscript/chNN.md` を新規作成しない。
 5. 本文執筆後は `review/` の該当チェックを更新する。
 
 ## 推奨Skill
 
 - 小説設計を対話で進める場合は `.agent/skills/novel-design-dialogue/SKILL.md` を使う。
-- Codex以外のAIには `aliases/novel-design-dialogue.md` を渡す。
+- Codex、Claude、Geminiは各ツールのSkillプロキシ（`.codex/skills/`、`.claude/skills/`、`.gemini/skills/`）経由で参照する。それ以外のAIには `.agent/skills/novel-design-dialogue/SKILL.md` を直接渡す。
 
 ## ファイル運用
 
@@ -38,7 +38,7 @@
 - `mystery/truth.md`: 犯人、動機、真相など重大ネタバレを管理する。
 - `mystery/evidence.md`: 証拠台帳を管理する。
 - `outline/chapter_outline.md`: 章単位の構成を管理する。
-- `manuscript/draft_01/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
+- `manuscript/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
 
 ## 禁止事項
 

@@ -6,7 +6,9 @@
 
 Phase 7: 本文執筆。
 
-Gate 1 から Gate 7 まで完了。本文執筆に進める。執筆時は、対象章の `outline/chapter_outline.md`、`outline/scene_list.md`、`mystery/evidence.md`、`mystery/foreshadowing.md` を確認してから `manuscript/draft_01/chNN.md` を作成する。
+Gate 1 から Gate 7 まで完了。本文執筆に進める。執筆時は、対象章の `outline/chapter_outline.md`、`outline/scene_list.md`、`mystery/evidence.md`、`mystery/foreshadowing.md` を確認してから `manuscript/chNN.md` を作成する。
+
+**注記**: 本スナップショットは Phase 1〜7(設計〜初稿執筆)の要約。全12章の初稿は完成し、Phase 8(改稿)の作業も完了済み。現在の状態は `project/phase_board.md` を正とする。
 
 ## 今回固めた主な設計
 
@@ -110,7 +112,7 @@ Gate 1 から Gate 7 まで完了。本文執筆に進める。執筆時は、�
 
 1. 執筆対象章を決める。
 2. 対象章の章アウトライン、シーンリスト、証拠、伏線を確認する。
-3. `manuscript/draft_01/chNN.md` を作成する。統合稿(compiled.md)は作らない。
+3. `manuscript/chNN.md` を作成する。統合稿(compiled.md)は作らない。
 
 ## 注意
 

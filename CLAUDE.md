@@ -13,11 +13,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 3. `project/design_gates.md` — ゲートのチェック状態（唯一の正）
 4. `project/phase_board.md` — 現在フェーズと Next Actions
 5. `project/canon.md` — 決定済み設定のみを記録（迷い中の案は書かない）
-6. 再開時は `project/design_snapshot.md` と `task.md` も読む
+6. 再開時は `project/design_snapshot.md` も読む。現在の残タスクは `project/phase_board.md` の Next Actions を正とする（`task.md` は改稿タスク完了に伴い削除済み）
 
 ## 設計ゲート制ワークフロー
 
-本文は最後に書く。`project/design_gates.md` の全ゲートが完了するまで `manuscript/draft_01/chNN.md` を新規作成しない。設計変更が起きたら、本文より先に設計ファイル（`project/`、`world/`、`characters/`、`mystery/`、`outline/`）を更新する。
+本文は最後に書く。`project/design_gates.md` の全ゲートが完了するまで `manuscript/chNN.md` を新規作成しない。設計変更が起きたら、本文より先に設計ファイル（`project/`、`world/`、`characters/`、`mystery/`、`outline/`）を更新する。
 
 Phase: 1 企画 → 2 キャラクター → 3 ミステリー核 → 4 世界観・考証 → 5 プロット → 6 執筆準備ゲート → 7 本文執筆 → 8 改稿。本文執筆後は `review/` の該当チェック（logic / historical / style / beta_reader）を更新する。
 
@@ -39,9 +39,9 @@ Phase: 1 企画 → 2 キャラクター → 3 ミステリー核 → 4 世界�
 - `mystery/` — `truth.md`（犯人・動機・真相。重大ネタバレ）、`evidence.md`（証拠台帳）、`foreshadowing.md`（伏線表）、`red_herrings.md`、`fair_play_check.md`
 - `world/` — 考証。年表、地理、医療、社会制度、交通・郵便
 - `outline/` — `synopsis.md`、`chapter_outline.md`（章構成）、`scene_list.md`
-- `manuscript/` — `draft_01/chNN.md`（章稿）。章単位のみで管理し、統合稿（compiled.md）は作らない
+- `manuscript/` — `chNN.md`（章稿）。章単位のみで管理し、統合稿（compiled.md）は作らない
 - `review/` — 改稿時のチェック結果を残す
-- `reference/` — 参照資料。既存資料は直下に保持し、追加整理は `raw/` と `notes/` を使う
+- `reference/` — 参照資料。`memo.md` に統合済み
 - `prompts/` — 役割別エージェント用プロンプト（outline / prose / mystery / history / editor）
 
 ## AI Skill

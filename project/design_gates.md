@@ -1,6 +1,6 @@
 # Design Gates
 
-本文執筆に入る前のゲート管理。未完了の項目がある場合、`manuscript/draft_01/chNN.md` を作成しない。
+本文執筆に入る前のゲート管理。未完了の項目がある場合、`manuscript/chNN.md` を作成しない。
 
 ## Gate 1: 企画
 

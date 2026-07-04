@@ -30,4 +30,4 @@
 
 ## 出力先
 
-- `manuscript/draft_01/chNN.md`
+- `manuscript/chNN.md`

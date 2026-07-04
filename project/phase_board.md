@@ -4,11 +4,11 @@
 
 ## Current Phase
 
-Phase 8: 改稿(初稿完成、レビュー待ち)
+Phase 8: 改稿(各種レビュー反映済み、ユーザーの最終通読待ち)
 
 ## Resume Notes
 
-次回再開時は `project/design_snapshot.md` と `task.md` を先に読む。人物弧、ハロウの位置づけ、完了済み設計、残タスクをそこに集約している。
+次回再開時は `project/design_snapshot.md` を先に読む。人物弧、ハロウの位置づけ、完了済み設計をそこに集約している。改稿タスクの完了履歴は git のコミットログ(`fix:`/`docs:` プレフィックス)を正とする(`task.md` は改稿タスク完了に伴い削除済み)。
 
 ## Phase Status
 
@@ -21,12 +21,10 @@ Phase 8: 改稿(初稿完成、レビュー待ち)
 | 5 | プロット設計 | 完了 |
 | 6 | 執筆準備ゲート | 完了 |
 | 7 | 本文執筆 | 完了(全12章・約67,900字の初稿) |
-| 8 | 改稿 | 準備中(review/ 更新から着手) |
+| 8 | 改稿 | review/ 全4チェック(logic / historical / style / beta_reader)の全章通し確認と、外部レビュー(claude / codex / gemini)の反映が完了。残るはユーザーの最終通読レビューのみ |
 
 ## Next Actions
 
-- 全12章の初稿が完成(第12章は未コミット)。
-- 次の作業: 全章を通した `review/` の各チェック(logic / historical / style / beta_reader)の更新と、ユーザーの通読レビュー。
-- 改稿(Phase 8)は、レビュー結果を受けてから着手する。
-- 各章の執筆前に `outline/chapter_outline.md` と `outline/scene_list.md` で目的、証拠、伏線、引きを確認する。
-- 原稿は `manuscript/draft_01/chNN.md` の章単位のみで管理する。統合稿は作らない。
+- ユーザーによる通読レビューを受け、指摘があれば改めて改稿する。確認観点は `review/beta_reader_questions.md` の「実読者レビューで特に確認したい点」を参照。
+- 各章を手直しする際は `outline/chapter_outline.md` と `outline/scene_list.md` で目的、証拠、伏線、引きを確認する。
+- 原稿は `manuscript/chNN.md` の章単位のみで管理する。統合稿は作らない。

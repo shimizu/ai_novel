@@ -47,7 +47,7 @@ Edit:
 - `world/medicine.md`
 - `world/society.md`
 - `world/transport_and_mail.md`
-- `reference/notes/*.md` when summarizing reference material
+- `reference/memo.md` when summarizing reference material
 - `project/design_gates.md`
 
 ## Plot Decisions

@@ -77,7 +77,7 @@
 - `world/medicine.md`
 - `world/society.md`
 - `world/transport_and_mail.md`
-- `reference/notes/`
+- `reference/memo.md`
 
 完了条件:
 
@@ -126,7 +126,7 @@
 
 更新対象:
 
-- `manuscript/draft_01/chNN.md`
+- `manuscript/chNN.md`
 
 完了条件:
 
