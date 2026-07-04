@@ -436,7 +436,7 @@ Claude向けには以下があります。
 現在のハーネスは主にMarkdown運用です。将来的に検証スクリプトを追加するなら、以下を自動チェック対象にできます。
 
 - `project/design_gates.md` の未完了項目がある状態で `manuscript/chNN.md` が新規作成されていないか。
-- 第12章末以前に `Arthur Conan Doyle` や姓が出ていないか。
+- 本文のどこにも `Arthur Conan Doyle` や姓が出ていないか(氏名は最後まで明示しない方式)。
 - `manuscript/` に `compiled.md` のような統合稿が作られていないか。
 - `mystery/evidence.md` の証拠が解決篇前に出ているか。
 - 実在人物名が架空犯罪の犯人として記述されていないか。
