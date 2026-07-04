@@ -7,7 +7,7 @@
 - `plan.md`: 企画書。作品の最上位方針。
 - `AGENTS.md`: AIエージェント向け作業ルール。
 - `project/`: 制作憲法、文体、正史、制約。
-- `reference/`: 参照資料。既存資料はこの直下に保持し、追加整理は `raw/` と `notes/` を使う。
+- `reference/`: 参照資料。既存資料はこの直下に保持。
 - `world/`: 年表、地理、医療、社会制度、交通・郵便。
 - `characters/`: 主要人物、関係者、キャスト管理。
 - `mystery/`: 真相、証拠、伏線、ミスリード、公平性チェック。
@@ -17,7 +17,6 @@
 - `prompts/`: 役割別AIエージェント用プロンプト。
 - `.agent/skills/`: AIエージェント向けの共有Skill本体。
 - `.claude/skills/`, `.codex/skills/`, `.gemini/skills/`: 各AIツール向けのSkillプロキシ。
-- `aliases/`: Codex以外のAIでも使うためのSkill呼び出し文。
 - `.claude/commands/`: Claude系ツール向けのスラッシュコマンド。
 
 ## Workflow
