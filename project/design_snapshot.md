@@ -4,9 +4,9 @@
 
 ## Current Phase
 
-Phase 5: プロット設計。
+Phase 7: 本文執筆。
 
-本文執筆は禁止。`project/design_gates.md` の Gate 1-6 が完了するまで `manuscript/draft_01/chNN.md` を作成しない。
+Gate 1 から Gate 7 まで完了。本文執筆に進める。執筆時は、対象章の `outline/chapter_outline.md`、`outline/scene_list.md`、`mystery/evidence.md`、`mystery/foreshadowing.md` を確認してから `manuscript/draft_01/chNN.md` を作成する。
 
 ## 今回固めた主な設計
 
@@ -95,12 +95,16 @@ Phase 5: プロット設計。
 - 10-12章で二重台帳、性病分類への押し込み、ベインブリッジの責任、クロウリーの私的実行役性、ハロウの思想的影を示す。
 - 強制連れ戻し場面は8章の転換点に置く。
 - `mystery/evidence.md` と `mystery/foreshadowing.md` の初出を章単位へ置き換えた。
+- 全36シーンの目的、登場人物、入る情報、出る情報を `outline/scene_list.md` に作成した。
+- 正体開示は第12章末、事件後にアーサーがナイチンゲールへ送る報告書簡の署名で行う。
+- 第12章末の署名で初めて `Arthur Conan Doyle` と出す。それまでは地の文、会話、差出人欄で姓を見せない。
+- 正体開示は、アーサーが個別観察を記録と制度へ接続する視点を得たことを、後の探偵小説の萌芽として読める余韻に接続する。
 
 ## 次回の推奨作業
 
-1. 全シーンの目的、登場人物、入る情報、出る情報を決める。
-2. 終盤の正体開示場面を、事件解決と接続する形で確定する。
-3. `review/logic_check.md`、`review/historical_check.md`、`review/style_check.md` の初期チェックを行う。
+1. 執筆対象章を決める。
+2. 対象章の章アウトライン、シーンリスト、証拠、伏線を確認する。
+3. `manuscript/draft_01/chNN.md` を作成し、`manuscript/compiled.md` を更新する。
 
 ## 注意
 

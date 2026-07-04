@@ -4,7 +4,7 @@
 
 ## Current Phase
 
-Phase 5: プロット設計
+Phase 7: 本文執筆
 
 ## Resume Notes
 
@@ -18,13 +18,13 @@ Phase 5: プロット設計
 | 2 | キャラクター設計 | 完了 |
 | 3 | 核となるミステリー設計 | 完了 |
 | 4 | 世界観・考証設計 | 完了 |
-| 5 | プロット設計 | 進行中 |
-| 6 | 執筆準備ゲート | 未着手 |
-| 7 | 本文執筆 | 禁止 |
+| 5 | プロット設計 | 完了 |
+| 6 | 執筆準備ゲート | 完了 |
+| 7 | 本文執筆 | 進行可能 |
 | 8 | 改稿 | 未着手 |
 
 ## Next Actions
 
-- 全シーンの目的、登場人物、入る情報、出る情報を決める。
-- 終盤の正体開示場面を、事件解決と接続する形で確定する。
-- `review/logic_check.md`、`review/historical_check.md`、`review/style_check.md` の初期チェックを行う。
+- 執筆対象章を決める。
+- `outline/chapter_outline.md` と `outline/scene_list.md` で対象章の目的、証拠、伏線、引きを確認する。
+- `manuscript/draft_01/chNN.md` を作成し、`manuscript/compiled.md` を更新する。
