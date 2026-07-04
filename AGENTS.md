@@ -38,7 +38,7 @@
 - `mystery/truth.md`: 犯人、動機、真相など重大ネタバレを管理する。
 - `mystery/evidence.md`: 証拠台帳を管理する。
 - `outline/chapter_outline.md`: 章単位の構成を管理する。
-- `manuscript/compiled.md`: 章稿を統合した読書用原稿を置く。
+- `manuscript/draft_01/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
 
 ## 禁止事項
 

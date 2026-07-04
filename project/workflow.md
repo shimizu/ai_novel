@@ -127,7 +127,6 @@
 更新対象:
 
 - `manuscript/draft_01/chNN.md`
-- `manuscript/compiled.md`
 
 完了条件:
 

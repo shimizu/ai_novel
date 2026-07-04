@@ -39,7 +39,7 @@ Phase: 1 企画 → 2 キャラクター → 3 ミステリー核 → 4 世界�
 - `mystery/` — `truth.md`（犯人・動機・真相。重大ネタバレ）、`evidence.md`（証拠台帳）、`foreshadowing.md`（伏線表）、`red_herrings.md`、`fair_play_check.md`
 - `world/` — 考証。年表、地理、医療、社会制度、交通・郵便
 - `outline/` — `synopsis.md`、`chapter_outline.md`（章構成）、`scene_list.md`
-- `manuscript/` — `draft_01/chNN.md`（章稿）、`compiled.md`（統合した読書用原稿）
+- `manuscript/` — `draft_01/chNN.md`（章稿）。章単位のみで管理し、統合稿（compiled.md）は作らない
 - `review/` — 改稿時のチェック結果を残す
 - `reference/` — 参照資料。既存資料は直下に保持し、追加整理は `raw/` と `notes/` を使う
 - `prompts/` — 役割別エージェント用プロンプト（outline / prose / mystery / history / editor）

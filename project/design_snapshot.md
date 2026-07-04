@@ -110,7 +110,7 @@ Gate 1 から Gate 7 まで完了。本文執筆に進める。執筆時は、�
 
 1. 執筆対象章を決める。
 2. 対象章の章アウトライン、シーンリスト、証拠、伏線を確認する。
-3. `manuscript/draft_01/chNN.md` を作成し、`manuscript/compiled.md` を更新する。
+3. `manuscript/draft_01/chNN.md` を作成する。統合稿(compiled.md)は作らない。
 
 ## 注意
 
