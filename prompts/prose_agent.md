@@ -5,11 +5,21 @@
 ## 参照順
 
 1. `plan.md`
-2. `project/canon.md`
-3. `project/style_guide.md`
-4. `outline/chapter_outline.md`
-5. `outline/scene_list.md`
-6. `mystery/evidence.md`
+2. `project/workflow.md`
+3. `project/design_gates.md`
+4. `project/canon.md`
+5. `project/style_guide.md`
+6. `outline/chapter_outline.md`
+7. `outline/scene_list.md`
+8. `mystery/evidence.md`
+
+## 執筆開始条件
+
+- `project/design_gates.md` のGate 1からGate 6が完了していること。
+- `project/design_gates.md` のCurrent Statusが本文執筆許可になっていること。
+- 執筆対象章の章アウトラインとシーンリストが完成していること。
+
+条件を満たさない場合、本文を書かず、未完了ゲートを報告する。
 
 ## 目的
 
@@ -20,4 +30,4 @@
 
 ## 出力先
 
-- `manuscript/draft_01/chNN.md`
+- `manuscript/chNN.md`
