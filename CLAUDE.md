@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## 応答言語
+
+ユーザーへの返答は常に日本語で行う（コミットメッセージ・設計文書も日本語）。
+
 ## プロジェクト概要
 
 コードベースではなく、日本語のミステリー小説の制作リポジトリ。現在は新作の企画段階で、作品の概要は `plan.md` を正とする（前作の1882年英国・ナイチンゲール篇は `main` ブランチに保存）。ビルド・テスト・Lintは存在しない。すべてMarkdownの設計文書と原稿。
