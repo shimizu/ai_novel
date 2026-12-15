@@ -9,7 +9,7 @@ Use this skill as a facilitator, not as a prose writer. Guide the user through d
 
 ## Core Rule
 
-Do not write manuscript prose while the project's design gates say drafting is forbidden. The only exception is a short voice trial that the gate checklist itself explicitly permits (for this repository, Gate 2.5 and `manuscript/trial/`). If the user asks to draft before gates are complete, explain which gate is blocking and continue design dialogue.
+Do not write manuscript prose while the project's design gates say drafting is forbidden. The only exception is a short voice trial that the gate checklist itself explicitly permits (for this repository, Gate 2.5 and `manuscript/trial/`), or a single early chapter that the gate checklist explicitly permits (Gate 2.7 and `manuscript/ch01.md`). If the user asks to draft before gates are complete, explain which gate is blocking and continue design dialogue.
 
 ## Repository Files
 
