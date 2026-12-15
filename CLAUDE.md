@@ -21,7 +21,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 設計ゲート制ワークフロー
 
-本文は最後に書く。`project/design_gates.md` の全ゲートが完了するまで `manuscript/chNN.md` を新規作成しない。例外は2つ。Gate 2.5「声の試し書き」の短い試し書きは `manuscript/trial/` に置いてよい（本文には流用しない）。Gate 2.7「第1章の先行執筆」を満たせば `manuscript/ch01.md` だけは先に書いてよい。設計変更が起きたら、本文より先に設計ファイル（`project/`、`world/`、`characters/`、`mystery/`、`outline/`）を更新する。
+本文は最後に書く。`project/design_gates.md` の全ゲートが完了するまで `manuscript/chNN.md` を新規作成しない。例外は2つ。Gate 2.5「声の試し書き」の短い試し書きは `manuscript/trial/` に置いてよい（本文には流用しない）。Gate 2.7「序と第1章の先行執筆」を満たせば `manuscript/ch00.md`（序）と `manuscript/ch01.md` だけは先に書いてよい。設計変更が起きたら、本文より先に設計ファイル（`project/`、`world/`、`characters/`、`mystery/`、`outline/`）を更新する。
 
 Phase: 1 企画 → 2 人物 → 2.5 声の試し書き → 3 侵食の核 → 4 世界観・考証 → 5 プロット → 6 執筆準備ゲート → 7 本文執筆 → 8 改稿。本文執筆後は `review/` の該当チェック（logic / historical / style / beta_reader）を更新する。
 
