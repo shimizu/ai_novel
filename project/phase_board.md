@@ -25,5 +25,6 @@ Phase 1: 企画の固定
 
 ## Next Actions
 
+- 主人公の職種を決める（破壊工作への経路になる）。
 - Gate 1 の残り: ログライン確定、作中年代・舞台、語りの人称と二層構成の形式、4派閥の架空名。
 - 決定事項を `project/premise.md`、`project/canon.md`、`project/constraints.md`、`project/style_guide.md` に反映する。
