@@ -4,27 +4,26 @@
 
 ## Current Phase
 
-Phase 8: 改稿(各種レビュー反映済み、ユーザーの最終通読待ち)
+Phase 1: 企画の固定
 
 ## Resume Notes
 
-次回再開時は `project/design_snapshot.md` を先に読む。人物弧、ハロウの位置づけ、完了済み設計をそこに集約している。改稿タスクの完了履歴は git のコミットログ(`fix:`/`docs:` プレフィックス)を正とする(`task.md` は改稿タスク完了に伴い削除済み)。
+新作として初期化済み。前作（1882年英国・ナイチンゲール篇）の全資料は `main` ブランチと git 履歴に残っている。
 
 ## Phase Status
 
 | Phase | 内容 | 状態 |
 |---|---|---|
-| 1 | 企画の固定 | 完了 |
-| 2 | キャラクター設計 | 完了 |
-| 3 | 核となるミステリー設計 | 完了 |
-| 4 | 世界観・考証設計 | 完了 |
-| 5 | プロット設計 | 完了 |
-| 6 | 執筆準備ゲート | 完了 |
-| 7 | 本文執筆 | 完了(全12章・約67,900字の初稿) |
-| 8 | 改稿 | review/ 全4チェック(logic / historical / style / beta_reader)の全章通し確認と、外部レビュー(claude / codex / gemini)の反映が完了。残るはユーザーの最終通読レビューのみ |
+| 1 | 企画の固定 | 未着手 |
+| 2 | キャラクター設計 | 未着手 |
+| 3 | 核となるミステリー設計 | 未着手 |
+| 4 | 世界観・考証設計 | 未着手 |
+| 5 | プロット設計 | 未着手 |
+| 6 | 執筆準備ゲート | 未着手 |
+| 7 | 本文執筆 | 未着手 |
+| 8 | 改稿 | 未着手 |
 
 ## Next Actions
 
-- ユーザーによる通読レビューを受け、指摘があれば改めて改稿する。確認観点は `review/beta_reader_questions.md` の「実読者レビューで特に確認したい点」を参照。
-- 各章を手直しする際は `outline/chapter_outline.md` と `outline/scene_list.md` で目的、証拠、伏線、引きを確認する。
-- 原稿は `manuscript/chNN.md` の章単位のみで管理する。統合稿は作らない。
+- `novel-design-dialogue` skill で企画対話を始め、`plan.md` のログライン・ジャンル・舞台・主要人物・語りを決める。
+- 決定事項を `project/premise.md`、`project/canon.md`、`project/constraints.md`、`project/style_guide.md` に反映する。

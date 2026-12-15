@@ -34,9 +34,11 @@
 更新対象:
 
 - `characters/cast.md`
-- `characters/arthur.md`
-- `characters/nightingale.md`
-- `characters/sutherland.md`
+- `characters/protagonist.md`
+- `characters/detective.md`
+- `characters/victim.md`
+- `characters/culprit.md`
+- `characters/suspects.md`
 - 必要に応じて新規人物ファイル
 
 完了条件:
@@ -61,30 +63,29 @@
 完了条件:
 
 - 中核事件、犯人、被害者、動機、犯行手段、隠蔽方法が決まっている。
-- ナイチンゲールが見抜く統計上の異常が決まっている。
-- アーサーが現場で拾うミクロ証拠が決まっている。
+- 探偵役が見抜く鍵となる手がかりが決まっている。
+- 視点人物が現場で拾う証拠が決まっている。
 - フーダニット、ハウダニット、ホワイダニットの焦点移動が決まっている。
 - 証拠台帳と伏線表が章単位で埋まっている。
 
 ## Phase 4: 世界観・考証設計
 
-目的: 史実、地理、医学、社会制度を事件と矛盾なく接続する。
+目的: 史実、地理、技術、社会制度を事件と矛盾なく接続する。
 
 更新対象:
 
 - `world/timeline.md`
 - `world/locations.md`
-- `world/medicine.md`
 - `world/society.md`
-- `world/transport_and_mail.md`
+- 必要に応じて `world/` に専用ファイル
 - `reference/memo.md`
 
 完了条件:
 
 - 作中年代が固定されている。
 - 主要人物の年齢、所在地、活動時期が確認されている。
-- 郵便、鉄道、電報の使い分けが決まっている。
-- 医療用語と制度説明の扱いが決まっている。
+- 事件に関わる交通・通信・技術の使い方が決まっている。
+- 専門用語と制度説明の扱いが決まっている。
 
 ## Phase 5: プロット設計
 
@@ -131,8 +132,8 @@
 完了条件:
 
 - 設計済みの証拠と伏線が本文に入っている。
-- アーサー一人称の視点が守られている。
-- 姓を伏せるルールが守られている。
+- `project/style_guide.md` の視点・呼称ルールが守られている。
+- `plan.md` の作品ルールが守られている。
 - 章末の引きが機能している。
 
 ## Phase 8: 改稿

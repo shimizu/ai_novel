@@ -44,9 +44,8 @@ Edit:
 
 - `world/timeline.md`
 - `world/locations.md`
-- `world/medicine.md`
 - `world/society.md`
-- `world/transport_and_mail.md`
+- additional topic files under `world/` as needed
 - `reference/memo.md` when summarizing reference material
 - `project/design_gates.md`
 
