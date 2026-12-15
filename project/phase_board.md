@@ -25,5 +25,6 @@ Phase 1: 企画の固定
 
 ## Next Actions
 
-- `novel-design-dialogue` skill で企画対話を始め、`plan.md` のログライン・ジャンル・舞台・主要人物・語りを決める。
+- 企画対話の続き: 破壊したデータセンターが誰のものか、結末の決断の解釈、主人公の出発点、取調官の役割を決める。
+- ジャンルがミステリーではないため、`project/design_gates.md` と `project/workflow.md` のミステリー前提の項目（犯人・証拠台帳・フェアプレイ等）を、心理サスペンス向けに読み替える。
 - 決定事項を `project/premise.md`、`project/canon.md`、`project/constraints.md`、`project/style_guide.md` に反映する。
