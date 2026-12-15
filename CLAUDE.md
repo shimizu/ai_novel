@@ -6,6 +6,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ユーザーへの返答は常に日本語で行う（コミットメッセージ・設計文書も日本語）。
 
+## このブランチ
+
+`essay/01` は、エッセイを書くためのブランチ。小説ではないので、設計ゲート（`project/design_gates.md`）と小説用の制作フローは使わない。進め方は `essays/README.md` に従う。
+
+- 原稿は `essays/` に置く。一本を一つのファイルにする
+- 文体は、小説『データセンター破壊計画』で決まった基本の文体（`project/base_style.md`）を使う。エッセイ用の決まりは `project/style_guide.md`。いちばんの見本は `reference/style_samples/04_seikatsu_kyujitsu.md`
+- 書くのは、ユーザーに実際にあったこと。聞いていない事実を、作って足さない。足りない細部は、ユーザーに聞く
+- 題材は、対話で決める。1〜3個の問いを出す
+
 ## プロジェクト概要
 
 コードベースではなく、日本語の小説の制作リポジトリ。`main` ブランチは、新しい作品を始めるための初期状態（空の設計テンプレート、基本の文体、制作の進め方）。ビルド・テスト・Lintは存在しない。すべてMarkdownの設計文書と原稿。

@@ -1,32 +1,15 @@
 # Phase Board
 
-現在の制作フェーズと直近の Next Actions を管理する。ゲートのチェック状態は `project/design_gates.md` を唯一の正とする。
-
 ## Current Phase
 
-Phase 1: 企画の固定
+エッセイ: 題材を決める
 
 ## Resume Notes
 
-`main` は新作用の初期状態。これまでの作品は `novel/datacenter-hakai-keikaku`、`novel/nightingale` の各ブランチにある。新しい作品は `novel/<作品名>` のブランチを切って始める。
-
-## Phase Status
-
-| Phase | 内容 | 状態 |
-|---|---|---|
-| 1 | 企画の固定 | 未着手 |
-| 2 | 人物設計 | 未着手 |
-| 2.5 | 声の試し書き | 未着手 |
-| 2.7 | 序盤の先行執筆 | 未着手 |
-| 3 | 物語の核の設計 | 未着手 |
-| 4 | 世界観・考証設計 | 未着手 |
-| 5 | プロット設計 | 未着手 |
-| 6 | 執筆準備ゲート | 未着手 |
-| 7 | 本文執筆 | 未着手 |
-| 8 | 改稿 | 未着手 |
+`essay/01` はエッセイ用のブランチ。小説の設計ゲートは使わない。進め方は `essays/README.md`、文体は `project/base_style.md` と `project/style_guide.md`。
 
 ## Next Actions
 
-- `novel/<作品名>` のブランチを切る。
-- `project/base_style.md`、`reference/style_samples/`、`project/lessons.md` を読む。
-- `novel-design-dialogue` skill で企画対話を始め、`plan.md` を埋める。
+- 題材を、対話で決める（何について書くか、長さ、載せる場所、一人称）。
+- 冒頭の数百字を試しに書いて、声を確かめる（`essays/trial/`）。
+- 本文を書く（`essays/`）。
