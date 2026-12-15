@@ -13,7 +13,7 @@
 ## 作品ルール
 
 - 作品固有のルールは `plan.md` と `project/canon.md` に従う（企画確定後に追記する）。
-- ミステリーはフェアプレイを守る。解決篇に入る前に必要証拠を読者へ提示する。
+- 本作は心理サスペンス。結末の理解に必要な事実は終盤より前に提示し、両義性は解釈の均衡で作る。`mystery/` は侵食の設計に読み替える（`project/workflow.md`）。
 - 史実と創作を混同しない。実在人物に架空犯罪を負わせない。
 - 医療、性病、強制検査、女性差別などの題材は、刺激ではなく制度と人物の問題として扱う。
 
@@ -34,8 +34,8 @@
 
 - `project/canon.md`: 決定済み設定のみを書く。
 - `project/style_guide.md`: 文体、呼称、視点、表記を管理する。
-- `mystery/truth.md`: 犯人、動機、真相など重大ネタバレを管理する。
-- `mystery/evidence.md`: 証拠台帳を管理する。
+- `mystery/truth.md`: 真相など重大ネタバレを管理する。
+- `mystery/evidence.md`: 侵食の段階表を管理する。
 - `outline/chapter_outline.md`: 章単位の構成を管理する。
 - `manuscript/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
 

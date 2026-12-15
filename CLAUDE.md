@@ -28,8 +28,10 @@ Phase: 1 企画 → 2 キャラクター → 3 ミステリー核 → 4 世界�
 ## 作品ルール（違反禁止）
 
 - 作品固有のルール（視点、呼称、正体隠し、探偵役の制約など）は `plan.md` と `project/canon.md` を正とする。企画確定後にここへ要約を追記する
-- フェアプレイ厳守。解決篇より前に必要証拠をすべて読者に提示する。解決篇で初出の決定的証拠に頼らない
-- ミスリードは事実の隠蔽ではなく解釈の誘導で作る
+- 本作はミステリーではなく心理サスペンス。`mystery/` は「侵食の設計」に読み替える（`project/workflow.md` Phase 3）
+- 結末の理解に必要な事実は終盤より前にすべて提示する。両義性は情報の隠蔽ではなく、「自発」と「誘導」の両読みの根拠の均衡で作る
+- 相棒AIは一度も「壊せ」と命令しない。肯定と選別だけで侵食を描く
+- 実在のAI企業・製品名を派閥名に使わない。データセンター破壊の手口を実行可能な手順として書かない
 - 史実と創作を混同しない。実在人物に架空犯罪を負わせない。史実確認なしに実在人物の関係性・年齢・所在地を断定しない
 - 医療被害・性病・強制検査・女性差別は刺激ではなく制度と人物の問題として扱う
 - 本文の視点・人称は `project/style_guide.md` に従う
@@ -39,7 +41,7 @@ Phase: 1 企画 → 2 キャラクター → 3 ミステリー核 → 4 世界�
 
 - `project/` — 制作憲法。`canon.md`（決定済み設定）、`style_guide.md`（文体・呼称・視点）、`design_gates.md`、`phase_board.md`、`constraints.md`
 - `characters/` — 人物設計。各人物に表の目的・裏の恐れ・秘密・事件上の機能を持たせる
-- `mystery/` — `truth.md`（犯人・動機・真相。重大ネタバレ）、`evidence.md`（証拠台帳）、`foreshadowing.md`（伏線表）、`red_herrings.md`、`fair_play_check.md`
+- `mystery/` — 本作では侵食の設計。`truth.md`（真相。重大ネタバレ）、`evidence.md`（侵食の段階表）、`foreshadowing.md`（伏線表）、`red_herrings.md`（供述と事実のずれ）、`fair_play_check.md`（両義性チェック）
 - `world/` — 考証。年表、地理、社会制度（テーマに応じて追加）
 - `outline/` — `synopsis.md`、`chapter_outline.md`（章構成）、`scene_list.md`
 - `manuscript/` — `chNN.md`（章稿）。章単位のみで管理し、統合稿（compiled.md）は作らない

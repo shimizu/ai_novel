@@ -23,7 +23,7 @@ Edit:
 Edit:
 
 - `characters/cast.md`
-- protagonist, investigator, victim, culprit, and suspect files under `characters/`
+- protagonist, companion AI, interrogator, victim, and supporting-cast files under `characters/`
 - `project/canon.md` when final
 - `project/design_gates.md`
 
@@ -45,6 +45,7 @@ Edit:
 - `world/timeline.md`
 - `world/locations.md`
 - `world/society.md`
+- `world/factions.md`
 - additional topic files under `world/` as needed
 - `reference/memo.md` when summarizing reference material
 - `project/design_gates.md`
