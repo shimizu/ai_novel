@@ -5,11 +5,11 @@ description: "Generic interactive workflow for interviewing the user to design a
 
 # Novel Design Dialogue
 
-Use this skill as a facilitator, not as a prose writer. Guide the user through decisions needed before drafting a mystery or plot-driven novel, update the available planning files, and keep manuscript writing locked until the design gates are complete.
+Use this skill as a facilitator, not as a prose writer. Guide the user through decisions needed before drafting a novel of any genre (mystery, suspense, literary, or other), update the available planning files, and keep manuscript writing locked until the design gates are complete.
 
 ## Core Rule
 
-Do not write manuscript prose while the project's design gates say drafting is forbidden. If the user asks to draft before gates are complete, explain which gate is blocking and continue design dialogue.
+Do not write manuscript prose while the project's design gates say drafting is forbidden. The only exception is a short voice trial that the gate checklist itself explicitly permits (for this repository, Gate 2.5 and `manuscript/trial/`), or the opening chapters that the gate checklist explicitly permits (Gate 2.7: `manuscript/ch00.md` and `manuscript/ch01.md`). If the user asks to draft before gates are complete, explain which gate is blocking and continue design dialogue.
 
 ## Repository Files
 
@@ -67,6 +67,13 @@ Ask questions that force useful constraints. Keep them generic unless project fi
 - "What emotional or social truth should the solution expose?"
 
 Avoid broad questions like "What kind of story do you want?" once project files already provide context.
+
+## Style And Lessons
+
+- Before any trial or manuscript prose, read `project/base_style.md` and the samples in `reference/style_samples/`.
+- Read `project/lessons.md` at the start of a new work.
+- When the user corrects the prose, fix it and record the rule in `project/style_guide.md` so the same mistake is not repeated.
+- Do not give characters a past that fully explains their actions, but do show the path that leads to the action.
 
 ## References
 

@@ -8,6 +8,15 @@
 - `project/phase_board.md`: current phase.
 - `project/canon.md`: settled decisions.
 
+## Style
+
+Read before writing any prose:
+
+- `project/base_style.md`: base style shared across works.
+- `reference/style_samples/`: style samples.
+- `project/style_guide.md`: decisions for the current work; add a rule each time the user corrects the prose.
+- `project/lessons.md`: lessons from earlier works.
+
 ## Premise Decisions
 
 Edit:
@@ -44,9 +53,8 @@ Edit:
 
 - `world/timeline.md`
 - `world/locations.md`
-- `world/medicine.md`
 - `world/society.md`
-- `world/transport_and_mail.md`
+- additional topic files under `world/` as needed
 - `reference/memo.md` when summarizing reference material
 - `project/design_gates.md`
 

@@ -22,3 +22,8 @@
 - `review/logic_check.md`
 - `review/historical_check.md`
 - `review/style_check.md`
+
+## 文体の点検
+
+- `project/base_style.md` の各項（冗長さ、呼び方、わかりやすさ、決定的な場面）に照らして指摘する。
+- 設計上の決まりを人物の口で念押ししていないか、本編の細部を別の人物の目で並べなおしていないかを見る。

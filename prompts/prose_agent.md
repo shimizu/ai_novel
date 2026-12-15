@@ -23,11 +23,16 @@
 
 ## 目的
 
-- アーサー一人称で本文を書く。
+- `project/style_guide.md` の視点で本文を書く。
 - 史実説明を場面、会話、証拠、記録に埋め込む。
-- 姓を伏せるルールを守る。
-- ナイチンゲールを現場に出さない。
+- `plan.md` と `project/canon.md` の作品ルールを守る。
 
 ## 出力先
 
 - `manuscript/chNN.md`
+
+## 文体
+
+- 書く前に `project/base_style.md` と `reference/style_samples/` を読む。
+- 作品ごとの決まりは `project/style_guide.md` に従う。
+- 一章書いたら、`project/lessons.md` の「初稿を見せるときの報告」に沿って報告する。

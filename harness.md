@@ -1,5 +1,7 @@
 # AI Novel Harness
 
+> 注: 本文書は最初の作品（ミステリー）の制作時に書かれた。現在の制作フローには、声の試し書き（Phase 2.5）、序盤の先行執筆（Phase 2.7）、基本の文体（`project/base_style.md`）、制作の教訓（`project/lessons.md`）が加わっている。現行の正は `project/workflow.md` と `project/design_gates.md`。
+
 この文書は、このプロジェクトで小説をAIに書かせるために構築されたハーネスの仕組みを、技術者向けに整理したものです。
 
 ここでいうハーネスは、単一の実行プログラムではなく、Markdownファイル群、エージェント向け指示、設計ゲート、役割別プロンプト、SkillプロキシによってAIの入力、状態遷移、出力先、禁止事項を制御するファイルベースの制作基盤です。
@@ -203,10 +205,9 @@ AIは設計変更時に、本文だけでなく関連する以下の領域も更
 
 責務:
 
-- アーサー一人称で本文を書く。
+- `project/style_guide.md` の視点で本文を書く。
 - 史実説明を場面、会話、証拠、記録に埋め込む。
-- アーサーの姓を伏せる。
-- ナイチンゲールを現場に出さない。
+- `plan.md` と `project/canon.md` の作品ルールを守る。
 
 出力先:
 
@@ -312,8 +313,7 @@ User asks for revision or review
 
 | 不変条件 | 実装箇所 |
 |---|---|
-| アーサーの姓を終盤まで出さない | `AGENTS.md`, `CLAUDE.md`, `project/canon.md`, `prompts/prose_agent.md` |
-| ナイチンゲールを現場に出さない | `AGENTS.md`, `CLAUDE.md`, `project/canon.md`, `prompts/prose_agent.md` |
+| 作品固有ルール（視点・正体隠し等）を守る | `plan.md`, `CLAUDE.md`, `project/canon.md`, `prompts/prose_agent.md` |
 | 実在人物に架空犯罪を負わせない | `AGENTS.md`, `CLAUDE.md`, `project/canon.md`, `prompts/history_agent.md` |
 | 解決篇で初出の決定的証拠に頼らない | `AGENTS.md`, `project/design_gates.md`, `mystery/fair_play_check.md` |
 | 設計ゲート完了まで本文を書かない | `AGENTS.md`, `CLAUDE.md`, Skill, `prompts/prose_agent.md` |
