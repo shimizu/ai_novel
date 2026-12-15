@@ -12,7 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - 原稿は `essays/` に置く。一本を一つのファイルにする
 - 文体は、小説『データセンター破壊計画』で決まった基本の文体（`project/base_style.md`）を使う。エッセイ用の決まりは `project/style_guide.md`。いちばんの見本は `reference/style_samples/04_seikatsu_kyujitsu.md`
-- 書くのは、ユーザーに実際にあったこと。聞いていない事実を、作って足さない。足りない細部は、ユーザーに聞く
+- エッセイでもあり、物語でもある。ユーザーから聞いた材料を核にして、細部や場面は膨らませてよい。聞いたとおりに書かなくてよい。膨らませて足したところは、見せるときにユーザーに伝える
 - 題材は、対話で決める。1〜3個の問いを出す
 
 ## プロジェクト概要
