@@ -149,3 +149,31 @@
 - [「日曜日、誰とも話さずに終わる」](https://ooishi9988.hatenablog.com/entry/2025/03/19/070000)
 - [30代独身男の悩み](https://ragnarokmametora.com/nichijyo/diary/4177)
 - [独身男性の休日に関する掲示板まとめ](https://nanjdesuno.blog.jp/archives/16843192.html)
+
+## 刑事手続きの考証（2026年12月15日調査）
+
+設備の破壊で取り調べを受けることがあるか、という問いへの調査。要点は `world/society.md`「事件の法的な扱い」にまとめた。
+
+- 器物損壊罪（刑法261条）: 3年以下の拘禁刑または30万円以下の罰金もしくは科料。2025年6月施行の改正で懲役が拘禁刑に変わった。親告罪（264条）。告訴期間は犯人を知った日から6か月
+- 電子計算機損壊等業務妨害罪（刑法234条の2）: 5年以下の拘禁刑または100万円以下の罰金。「その他の方法」を含む。未遂処罰は2011年改正で新設。偽計・威力業務妨害罪（最高3年）の特別罪と解されている
+- 逮捕後の流れ: 警察48時間、検察24時間、勾留10日、延長10日で、最長23日
+- 取り調べの録音・録画の義務は、裁判員裁判対象事件などに限られる（2019年6月から）
+- 私人による現行犯逮捕（刑事訴訟法213条）と引き渡し（214条）。警備員も私人
+- 建造物侵入罪の「侵入」は、管理権者の意思に反する立ち入り（最判昭和58年4月8日）。従業員の事案を直接扱う判例は今回の調査では確認できず
+
+未確認: 威力業務妨害罪の罰金額、建造物侵入罪の法定刑、従業員の立ち入りに関する判例、2030年代後半までの制度変更。
+
+### 出典
+
+- [刑法第261条（Wikibooks）](https://ja.wikibooks.org/wiki/%E5%88%91%E6%B3%95%E7%AC%AC261%E6%9D%A1)
+- [器物損壊の告訴に関する解説](https://office-tree.jp/blog/criminal-complaint/property-damage-criminal-complaint/)
+- [刑法（日本法令外国語訳データベース）](https://www.japaneselawtranslation.go.jp/ja/laws/view/1960/ja)
+- [刑法234条の2 電子計算機損壊等業務妨害（law-lib.jp）](https://law-lib.jp/subjects/3/provisions/1604)
+- [法務省資料（電子計算機損壊等業務妨害未遂の処罰）](https://www.moj.go.jp/content/001267492.pdf)
+- [逮捕されたらどうなる？逮捕から起訴までの流れ（弁護士JP）](https://www.ben54.jp/column/crime/4)
+- [逮捕後の流れ（デイライト法律事務所）](https://www.daylight-law.jp/criminal/arrest/)
+- [警察白書 令和元年（取調べの録音・録画）](https://www.npa.go.jp/hakusyo/r01/honbun/html/v2223000.html)
+- [刑事訴訟法第213条（Wikibooks）](https://ja.wikibooks.org/wiki/%E5%88%91%E4%BA%8B%E8%A8%B4%E8%A8%9F%E6%B3%95%E7%AC%AC213%E6%9D%A1)
+- [刑事訴訟法第214条（Wikibooks）](https://ja.wikibooks.org/wiki/%E5%88%91%E4%BA%8B%E8%A8%B4%E8%A8%9F%E6%B3%95%E7%AC%AC214%E6%9D%A1)
+- [私人逮捕とは（デイライト法律事務所）](https://www.daylight-law.jp/criminal/qa/qa117/)
+- [建造物侵入罪に関する最高裁判例（裁判所）](https://www.courts.go.jp/hanrei/55640/detail2/index.html)
