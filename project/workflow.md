@@ -94,6 +94,7 @@
 更新対象:
 
 - `outline/synopsis.md`
+- `outline/life_episodes.md`
 - `outline/chapter_outline.md`
 - `outline/scene_list.md`
 

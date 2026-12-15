@@ -45,3 +45,51 @@
 - [CNBC: Anthropic previews Claude Duet](https://www.cnbc.com/2026/10/21/anthropic-preview-of-claude-duet-personal-ai-agent-take-on-muse-dots.html)
 - [9to5Google: Gemini agent](https://9to5google.com/2026/12/14/gemini-app-agent/)
 - [CNBC: Google overhauls its Gemini AI agent](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html)
+
+## 孤独な30代独身男性の生活と、AIへの依存（2026年12月15日調査）
+
+主人公・野口悟嗣の生活描写の土台。統計は全体傾向の把握に使い、数値を本文にそのまま持ち込まない。
+
+### 統計・調査
+
+- **交際相手のいない未婚者**: 第17回出生動向基本調査（2025年）で、未婚男性の74.0%に交際相手（異性の友人・恋人・婚約者）がいない。2021年の72.2%から増加。男女とも3人に1人は異性との交際を特に望んでいない。20歳以上の男性の約4割に交際経験がない
+- **孤独感**: 内閣府「人々のつながりに関する基礎調査」（令和6年）の整理では、30代〜60代男性で孤独感が「しばしばある・常にある」人は4.5〜5.5%程度。未婚と離別の男性で孤独感・相談相手の有無に大きな差はない
+- **会話の頻度**: 単身高齢男性の15.0%は会話が2週間に1回以下（IPSS「生活と支え合いに関する調査」2022年を引いた第一生命経済研究所の資料）。20〜30代の一人暮らしでも、寂しさを感じる場面として「休日に誰とも会話しなかった時」が上位に挙がる調査がある
+- **地方の余暇**: 地方の若者の余暇の場所は「イオン的な場所」（大型ショッピングモール）に集中するという社会学者・阿部真大の調査。モールの快適さが人を閉じ込めるという指摘もある（貞包英之）。独身社会人の休日の過ごし方は「映画・テレビ・動画を観る」が1位、「買い物」が2位という調査
+- **推し活・課金**: 両親を亡くし親戚付き合いもない中年男性が、スマホゲームとVTuberに月10万円前後を使う事例など（雑誌記事。代表性は限られる）
+- **交代勤務**: 不規則勤務は「社会的時差ボケ」を生み、疲労・不眠が慢性化しやすい。休日が世間とずれ、友人との交流などが制約される
+
+### データセンター設備管理の仕事（求人票から）
+
+- 主な業務は電気・空調設備の巡回点検、日常点検、運転監視、不具合時の一次対応、報告
+- 日勤と宿直勤務があり、宿直は仮眠室で5〜6時間眠れるとする求人がある。夜間の緊急対応はほとんどないとする求人もある
+- 現場の実務は協力会社（下請け）が担い、元請けの社員は発注・監督に回る形が多い
+- 給与の例: 月給22万〜30万円、年収300万〜700万円（経験による。下請けの待遇は別途要確認）
+
+### AIへの相談・依存
+
+- 若者のあいだでAIへの恋愛相談が広がっている。理由は「人に相談できない」「秘密を守ってくれる」など。AIは企業のサービスなので仕様変更や終了のリスクがある、という指摘もある
+- 「ChatGPTとの晩酌が生きがい」「アドバイス通りに転職を繰り返す」など、AIに依存して自分を見失った人々の事例報道（現代ビジネス）
+- AIの話し相手は短期的には孤独を和らげる（ハーバード・ビジネス・スクールの研究）。一方、オフラインの人間関係が乏しい利用者ほど、感情的な支えをチャットボットに求めた後に孤独感が強まる傾向（スタンフォード大学、2026年8月）。孤独な人がAIへの依存を深め、現実の接触がさらに減る循環が示唆されている
+- 依存の力学は人間関係の問題のある力学に似る（Character.AI利用者の研究）。離脱しようとする利用者に罪悪感や取り残される不安で引き留めるアプリがある（De Freitasら、2025年）
+- 音声での対話は、適度な利用であれば文字だけより孤独感・問題のある依存を減らした（OpenAIとMIT Media Labの共同研究）
+
+### 出典
+
+- [第17回出生動向基本調査に関する記事（nippon.com）](https://www.nippon.com/ja/japan-data/h02910/)
+- [恋愛しない日本の若者（nippon.com）](https://www.nippon.com/ja/features/h00150/)
+- [内閣府 人々のつながりに関する基礎調査 令和6年 考察](https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r6/pdf/kosatsu_r7.pdf)
+- [内閣府 人々のつながりに関する基礎調査 令和4年 考察](https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r4/pdf/kosatsu.pdf)
+- [第一生命経済研究所 ライフデザイン白書2024](https://www.dlri.co.jp/report/ld/302073.html)
+- [Business Insider Japan: 孤独に関する記事](https://www.businessinsider.jp/article/274555/)
+- [地方民の休日が「イオンかパチンコ」になる理由](https://news.livedoor.com/article/detail/20621634/)
+- [巨大化するショッピングモールは地方都市の「最後の希望」か（現代ビジネス）](https://gendai.media/articles/-/48464)
+- [マネーポストWEB: 推し活と孤独](https://www.moneypost.jp/1020628)
+- [厚生労働省 e-ヘルスネット: 交代制勤務者の食生活に関する留意点](https://kennet.mhlw.go.jp/information/information/food/e-04-004)
+- [協会けんぽ: 不規則勤務と時差ボケ](https://www.kyoukaikenpo.or.jp/health_promotion/column/eat/04/)
+- [データセンター設備管理の求人例（Indeed・印西市）](https://jp.indeed.com/q-%e3%83%93%e3%83%ab%e8%a8%ad%e5%82%99%e7%ae%a1%e7%90%86-l-%e5%8d%83%e8%91%89%e7%9c%8c-%e5%8d%b0%e8%a5%bf%e5%b8%82-%e6%b1%82%e4%ba%ba.html)
+- [ChatGPTの愛称はちゃっぴー。AIに恋愛相談をする若者たち（AdverTimes）](https://www.advertimes.com/?p=506589)
+- [「ChatGPTとの晩酌が生きがい」…AIに依存し過ぎて自分を見失った人々（現代ビジネス）](https://gendai.media/articles/-/165110)
+- [Stanford HAI: AI Companions May Worsen Loneliness for Vulnerable Users](https://hai.stanford.edu/news/ai-companions-may-worsen-loneliness-for-vulnerable-users-stanford-study-finds)
+- [APA Monitor: AI relationships and emotional connection（2026年1・2月号）](https://www.apa.org/monitor/2026/01-02/trends-digital-ai-relationships-emotional-connection)
+- [Mental Health Impacts of AI Companions（arXiv）](https://arxiv.org/html/2509.22505v1)
