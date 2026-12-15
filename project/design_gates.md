@@ -102,4 +102,4 @@
 - 序（`manuscript/ch00.md`）と第1章（`manuscript/ch01.md`）は初稿済み・ユーザー承認済み
 - 次は第2章「封筒」。各章は `outline/scene_list.md` の該当章に沿って書く
 - 一章書くごとに、`review/` の章別チェックと `mystery/fair_play_check.md` の「説明しすぎのチェック」を確かめる
-- 執筆中に残る確認事項は `review/logic_check.md` と `review/historical_check.md` の未チェック項目（第12章で壊す号機、未確認の考証）
+- 執筆中に残る確認事項は `review/logic_check.md` と `review/historical_check.md` の未チェック項目（第13章で壊す号機、未確認の考証）
