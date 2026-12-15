@@ -25,5 +25,5 @@ Phase 1: 企画の固定
 
 ## Next Actions
 
-- Gate 1 の残り: ログライン確定、作中年代・舞台、4派閥の架空名と主人公の派閥。
+- Gate 1 の残り: ログライン確定、作中年代・舞台、主人公の派閥と勤め先の派閥。
 - 決定事項を `project/premise.md`、`project/canon.md`、`project/constraints.md`、`project/style_guide.md` に反映する。
