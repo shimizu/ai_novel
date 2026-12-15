@@ -8,7 +8,7 @@
 
 ## Resume Notes
 
-再開時は `project/design_snapshot.md` を先に読む。前作（1882年英国・ナイチンゲール篇）の全資料は `main` ブランチと git 履歴に残っている。
+再開時は `project/design_snapshot.md` を先に読む。この作品の保存ブランチは `novel/datacenter-hakai-keikaku`。前作（1882年英国・ナイチンゲール篇）の全資料は `novel/nightingale` ブランチに残っている。`main` は新作用の初期状態。
 
 ## Phase Status
 
