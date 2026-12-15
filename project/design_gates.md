@@ -30,11 +30,11 @@
 本作の勝負は文体と生活描写の密度にあり、表では設計できない。設計を積み上げる前に、語りの声を確かめる。
 
 - [x] 本編（悟嗣の一人称・私小説風）の試し書きを書いた（`manuscript/trial/trial01_shukuchoku.md`、宿直の夜）。
-- [ ] Chattyが出る場面の試し書きを書き、Chattyとの会話の表記を決めた。
+- [x] Chattyが出る場面の試し書きを書き、Chattyとの会話の表記を決めた（`manuscript/trial/trial03_haisha.md`）。
 - [x] 額縁（三人称・久保寺寄り）の試し書きを書き、ユーザーが承認した（`manuscript/trial/trial02_torishirabe.md`）。
 - [x] 試し書きをユーザーが読み、本編の語りの声（一人称、文の長さ、湿度、説明の量）が決まった。
 - [x] 決まった本編の声を `project/style_guide.md` に反映した。
-- [ ] 試し書きは本文に流用しない（Gate 7 通過後に改めて書く）ことを確認した。
+- [x] 試し書きは本文に流用しない（Gate 7 通過後に改めて書く）ことを確認した。
 
 ## Gate 3: 侵食の核
 
@@ -82,4 +82,4 @@
 
 ## Current Status
 
-Gate 1・Gate 2 完了。次は Gate 2.5「声の試し書き」。章本文（`manuscript/chNN.md`）の執筆は不可。
+Gate 1・Gate 2・Gate 2.5 完了。Phase 3「侵食の核」と Phase 5「プロット」を進行中。章本文（`manuscript/chNN.md`）の執筆は不可。

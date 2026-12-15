@@ -19,6 +19,7 @@
 - イヤホン越しの即時の助言: 作中の標準機能として扱う
 - 額縁の視点: 三人称（刑事寄り）
 - 額縁の文体: 確定。三人称・久保寺寄り、会話はかぎ括弧。見本は `manuscript/trial/trial02_torishirabe.md`
+- Chattyとの会話の表記: Chattyの言葉だけをかぎ括弧に入れる。私の言葉と人間との会話は地の文に溶かす。見本は `manuscript/trial/trial03_haisha.md`
 - 本編の文体: 確定。一人称「私」、乾いた私小説風。見本は `manuscript/trial/trial01_shukuchoku.md`、規則は `project/style_guide.md`
 - 読ませるもの: 主人公の思想がAIによって少しずつ侵食されていく過程
 - 結末: 最後の決断が本人の意志かAIの誘導か、判定できないまま終える。最後に取調官（読者）も同じ構造の中にいると気づかせる
