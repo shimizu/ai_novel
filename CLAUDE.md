@@ -16,6 +16,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 |---|---|
 | `novel/datacenter-hakai-keikaku` | 『データセンター破壊計画』。近未来SF・心理サスペンス。基本の文体はこの作品で決まった |
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
+| `novel/yami-baito-bot` | 『闇バイトBOT』。『データセンター破壊計画』と同じ世界の近未来SF。AIキャラクターチャットの運営側で働くデータサイエンティストの話 |
 
 新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には作品の中身を入れない。
 
