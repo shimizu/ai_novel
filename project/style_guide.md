@@ -34,7 +34,8 @@
 ## 見本
 
 - `manuscript/trial/01_nichijo_asa.md` — 朝の暮らし。語り手の声
-- `manuscript/trial/02_kaigi.md` — チームミーティング。合成音声の会話の書き方
+- `manuscript/trial/02_kaigi.md` — チームミーティング。合成音声の会話の書き方（序章の用語とステージの切り方に合わせて、直す必要がある）
+- `manuscript/trial/03_josho.md` — 序章。charalio の説明。事典のような地の文と、業界の用語の濃さ。作者が承認した
 
 ## 制作中に足した規則
 
