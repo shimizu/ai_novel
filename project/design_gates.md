@@ -27,8 +27,8 @@
 
 - [x] `project/base_style.md` と `reference/style_samples/` を読んだ。
 - [x] 視点ごとに、短い試し書きを書いた（`manuscript/trial/`）。
-- [ ] 作者が読んで、語りの声を承認した。
-- [ ] 決まった声を `project/style_guide.md` に反映した。
+- [x] 作者が読んで、語りの声を承認した。
+- [x] 決まった声を `project/style_guide.md` に反映した。
 
 ## Gate 2.7: 序盤の先行執筆
 
