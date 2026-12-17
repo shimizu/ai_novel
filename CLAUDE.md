@@ -18,7 +18,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
 | `novel/yami-baito-bot` | 『闇バイトBOT』。『データセンター破壊計画』と同じ世界の近未来SF。AIキャラクターチャットの運営側で働くデータサイエンティストの話 |
 
-新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には作品の中身を入れない。
+新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には、原稿と、作品固有の設計を入れない。作品をまたいで使う世界観と材料帳は、`main` の `shared/` に置く。
 
 ## 作業開始時に読むファイル（この順で）
 
@@ -30,6 +30,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 6. `project/base_style.md` — 基本の文体。見本は `reference/style_samples/`
 7. `project/lessons.md` — これまでの制作の教訓
 8. 再開時は `project/design_snapshot.md` も読む
+9. 既存の世界で書く作品は `shared/world/` の該当ファイル、私小説とエッセイは `shared/material/` も読む
 
 ## 設計ゲート制ワークフロー
 
@@ -38,6 +39,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Phase: 1 企画 → 2 人物 → 2.5 声の試し書き → 2.7 序盤の先行執筆 → 3 物語の核 → 4 世界観・考証 → 5 プロット → 6 執筆準備ゲート → 7 本文執筆 → 8 改稿。本文執筆後は `review/` の該当チェックを更新する。
 
 設計は対話で進める。1〜3個の問いと、選択肢と、おすすめを出す。決めるのはユーザー。
+
+私小説は、聞き取り（Phase 0）から始め、声の試し書きを企画より前に進める。読み替えは `project/workflow.md`「私小説の場合の読み替え」と `project/design_gates.md`「私小説の場合」。
+
+## セッションの切り方と申し送り
+
+次のセッションに残るのは、プッシュしたファイルだけ。詳細は `project/workflow.md`「セッションの切り方と申し送り」。
+
+- 新しい作品は、新しいセッションで始める。通し読みの点検も、書いたセッションとは別のセッションでする
+- セッションを終える前に、`project/phase_board.md`（現在地と次にやること）と `project/design_snapshot.md`（その回で決まったこと）を更新し、コミットしてプッシュする
+- 決まったことは、その場でファイルに書く。会話の中だけに残さない
 
 ## 文体
 
@@ -67,6 +78,7 @@ Phase: 1 企画 → 2 人物 → 2.5 声の試し書き → 2.7 序盤の先行�
 - `review/` — チェックの結果を残す
 - `reference/` — 参照資料。`memo.md` に取材の要約、`style_samples/` に文体の見本
 - `prompts/` — 役割別エージェント用プロンプト
+- `shared/` — 作品をまたいで使うもの。`world/` に共有の世界観（世界ごとに一つのファイル）、`material/` に私小説とエッセイの材料帳（作者の年表、聞き取りのメモ）。直すときは `main` に入れる
 
 ## AI Skill
 
