@@ -8,7 +8,7 @@ Phase 1: 企画の固定
 
 ## Resume Notes
 
-`main` は新作用の初期状態。これまでの作品は `novel/datacenter-hakai-keikaku`、`novel/nightingale` の各ブランチにある。新しい作品は `novel/<作品名>` のブランチを切って始める。
+`main` は新作用の初期状態。これまでの作品は `novel/datacenter-hakai-keikaku`、`novel/nightingale`、`novel/yami-baito-bot` の各ブランチにある。新しい作品は `novel/<作品名>` のブランチを切って始める。
 
 ## Phase Status
 
@@ -29,4 +29,6 @@ Phase 1: 企画の固定
 
 - `novel/<作品名>` のブランチを切る。
 - `project/base_style.md`、`reference/style_samples/`、`project/lessons.md` を読む。
-- `novel-design-dialogue` skill で企画対話を始め、`plan.md` を埋める。
+- 既存の世界で書くなら `shared/world/`、私小説なら `shared/material/` を読む。
+- `novel-design-dialogue` skill で企画対話を始め、`plan.md` を埋める。私小説は、聞き取り（Phase 0）から始める。
+- セッションを終える前に、このファイルと `project/design_snapshot.md` を更新し、プッシュする。

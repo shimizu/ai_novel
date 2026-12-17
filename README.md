@@ -10,8 +10,9 @@ AIエージェントを使った小説制作Project。`main` ブランチは、�
 |---|---|
 | `novel/datacenter-hakai-keikaku` | 『データセンター破壊計画』（近未来SF・心理サスペンス、約5万6千字） |
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
+| `novel/yami-baito-bot` | 『闇バイトBOT』（『データセンター破壊計画』と同じ世界の近未来SF、約3万8千字） |
 
-新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。
+新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。作品をまたいで使う世界観と材料帳は、`main` の `shared/` にある。
 
 ## 文体
 
@@ -32,6 +33,7 @@ AIエージェントを使った小説制作Project。`main` ブランチは、�
 - `manuscript/`: 本文草稿。章単位のみで管理し、統合稿は作らない。
 - `review/`: 論理、考証、文体、ベータ読者向け確認。
 - `prompts/`: 役割別AIエージェント用プロンプト。
+- `shared/`: 作品をまたいで使うもの。共有の世界観（`world/`）と、私小説・エッセイの材料帳（`material/`）。
 - `.agent/skills/`: AIエージェント向けの共有Skill本体。
 - `.claude/skills/`, `.codex/skills/`, `.gemini/skills/`: 各AIツール向けのSkillプロキシ。
 - `.claude/commands/`: Claude系ツール向けのスラッシュコマンド。

@@ -29,6 +29,8 @@
 3. 設計フェーズ中は `characters/`、`mystery/`、`world/`、`outline/` を更新する。
 4. すべての設計ゲートが完了するまで、本文ファイル `manuscript/chNN.md` を新規作成しない。
 5. 本文執筆後は `review/` の該当チェックを更新する。
+6. 私小説は、聞き取りから始める（`project/workflow.md`「私小説の場合の読み替え」）。
+7. セッションを終える前に、`project/phase_board.md` と `project/design_snapshot.md` を更新し、コミットしてプッシュする（`project/workflow.md`「セッションの切り方と申し送り」）。
 
 ## 推奨Skill
 
@@ -43,6 +45,7 @@
 - `mystery/evidence.md`: 証拠台帳を管理する。
 - `outline/chapter_outline.md`: 章単位の構成を管理する。
 - `manuscript/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
+- `shared/world/`: 複数の作品で共有する世界観。`shared/material/`: 私小説とエッセイの材料帳。どちらも `main` で直す。
 
 ## 禁止事項
 
