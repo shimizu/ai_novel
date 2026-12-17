@@ -18,7 +18,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
 | `novel/yami-baito-bot` | 『闇バイトBOT』。『データセンター破壊計画』と同じ世界の近未来SF。AIキャラクターチャットの運営側で働くデータサイエンティストの話 |
 
-新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には、原稿と、作品固有の設計を入れない。作品をまたいで使う世界観と材料帳は、`main` の `shared/` に置く。
+シリーズは二つある。『データセンター破壊計画』と『闇バイトBOT』は「Muleシリーズ」、`novel/nightingale` は「ナイチンゲールシリーズ」の第一作。エッセイは `essay/NN` のブランチにある。シリーズごとの共有の設定（パック）は `shared/series/`、一覧は `shared/series/README.md`。
+
+新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には、原稿と、作品固有の設計を入れない。作品をまたいで使うもの（シリーズのパック、形式ごとの進め方、材料帳）は、`main` の `shared/` に置く。
+
+## 新しい作品を始めるとき
+
+ユーザーが「〇〇シリーズの新作を書く」「エッセイの新作を書くよ」「新しい私小説を始める」「新しい小説を書く」「新しいシリーズを始める」のように言ったら、`start-work` skill を使う（実体は `.agent/skills/start-work/SKILL.md`）。シリーズと形式を読みとり、`shared/series/README.md` の一覧からパックを引いて読みこみ、読んだものと最初の問いを報告する。
+
+- シリーズ: 一覧にあるもの／なし／新しいシリーズ。一覧にない名前は、新しいシリーズか言い間違いかを聞く
+- 形式: 小説／私小説／エッセイ。言わなければ小説
+- 前の作品の原稿は、パックが指定した見本の章のほかは読まない
+- 作品が一区切りついたら、パックを更新する（同じ skill の「作品が一区切りついたとき」）
 
 ## 作業開始時に読むファイル（この順で）
 
@@ -30,7 +41,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 6. `project/base_style.md` — 基本の文体。見本は `reference/style_samples/`
 7. `project/lessons.md` — これまでの制作の教訓
 8. 再開時は `project/design_snapshot.md` も読む
-9. 既存の世界で書く作品は `shared/world/` の該当ファイル、私小説とエッセイは `shared/material/` も読む
+9. シリーズの作品は `shared/series/<名前>/start.md` が指定するもの、私小説とエッセイは `shared/material/`、エッセイは `shared/forms/essay.md` も読む
 
 ## 設計ゲート制ワークフロー
 
@@ -78,8 +89,10 @@ Phase: 1 企画 → 2 人物 → 2.5 声の試し書き → 2.7 序盤の先行�
 - `review/` — チェックの結果を残す
 - `reference/` — 参照資料。`memo.md` に取材の要約、`style_samples/` に文体の見本
 - `prompts/` — 役割別エージェント用プロンプト
-- `shared/` — 作品をまたいで使うもの。`world/` に共有の世界観（世界ごとに一つのファイル）、`material/` に私小説とエッセイの材料帳（作者の年表、聞き取りのメモ）。直すときは `main` に入れる
+- `shared/` — 作品をまたいで使うもの。`series/` にシリーズごとのパック（世界観、続けて出る人物、これまでの作品の要約、決まり）、`forms/` に形式ごとの進め方（エッセイ）、`material/` に私小説とエッセイの材料帳（作者の年表、聞き取りのメモ）。直すときは `main` に入れる
 
 ## AI Skill
+
+新しい作品を始めるときは `start-work` skill を使う（上の「新しい作品を始めるとき」）。
 
 対話で小説設計を進める場合は `novel-design-dialogue` skill を使う（実体は `.agent/skills/novel-design-dialogue/SKILL.md`、Claude用プロキシは `.claude/skills/novel-design-dialogue/SKILL.md`）。設計ゲート未完了の間は、ゲートが認める範囲を除いて本文執筆を拒否し、設計対話を続ける。
