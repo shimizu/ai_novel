@@ -18,6 +18,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
 | `novel/yami-baito-bot` | 『闇バイトBOT』。『データセンター破壊計画』と同じ世界の近未来SF。AIキャラクターチャットの運営側で働くデータサイエンティストの話 |
 
+『データセンター破壊計画』と『闇バイトBOT』が共有する世界を「Muleシリーズ」と呼ぶ。共有の設定は `shared/world/mule_series.md`。
+
 新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。`main` には、原稿と、作品固有の設計を入れない。作品をまたいで使う世界観と材料帳は、`main` の `shared/` に置く。
 
 ## 作業開始時に読むファイル（この順で）
