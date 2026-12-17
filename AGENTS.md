@@ -34,6 +34,7 @@
 
 ## 推奨Skill
 
+- 新しい作品を始める場合（「〇〇シリーズの新作を書く」「エッセイの新作を書く」など）は `.agent/skills/start-work/SKILL.md` を使う。
 - 小説設計を対話で進める場合は `.agent/skills/novel-design-dialogue/SKILL.md` を使う。
 - Codex、Claude、Geminiは各ツールのSkillプロキシ（`.codex/skills/`、`.claude/skills/`、`.gemini/skills/`）経由で参照する。それ以外のAIには `.agent/skills/novel-design-dialogue/SKILL.md` を直接渡す。
 
@@ -45,7 +46,7 @@
 - `mystery/evidence.md`: 証拠台帳を管理する。
 - `outline/chapter_outline.md`: 章単位の構成を管理する。
 - `manuscript/chNN.md`: 章単位の本文のみを置く。統合稿(compiled)は作らない。
-- `shared/world/`: 複数の作品で共有する世界観。`shared/material/`: 私小説とエッセイの材料帳。どちらも `main` で直す。
+- `shared/series/`: シリーズごとのパック（一覧は `shared/series/README.md`）。`shared/forms/`: 形式ごとの進め方。`shared/material/`: 私小説とエッセイの材料帳。どれも `main` で直す。
 
 ## 禁止事項
 

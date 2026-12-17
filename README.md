@@ -12,7 +12,7 @@ AIエージェントを使った小説制作Project。`main` ブランチは、�
 | `novel/nightingale` | 1882年英国を舞台にした仮想歴史ミステリー（ナイチンゲール篇） |
 | `novel/yami-baito-bot` | 『闇バイトBOT』（『データセンター破壊計画』と同じ世界の近未来SF、約3万8千字） |
 
-『データセンター破壊計画』と『闇バイトBOT』は、同じ世界を舞台にした「Muleシリーズ」。共有の設定は `shared/world/mule_series.md`。
+『データセンター破壊計画』と『闇バイトBOT』は、同じ世界を舞台にした「Muleシリーズ」。`novel/nightingale` は「ナイチンゲールシリーズ」の第一作。シリーズごとの共有の設定は `shared/series/` にある。
 
 新しい作品は、`main` から `novel/<作品名>` のブランチを切って始める。作品をまたいで使う世界観と材料帳は、`main` の `shared/` にある。
 
@@ -35,7 +35,7 @@ AIエージェントを使った小説制作Project。`main` ブランチは、�
 - `manuscript/`: 本文草稿。章単位のみで管理し、統合稿は作らない。
 - `review/`: 論理、考証、文体、ベータ読者向け確認。
 - `prompts/`: 役割別AIエージェント用プロンプト。
-- `shared/`: 作品をまたいで使うもの。共有の世界観（`world/`）と、私小説・エッセイの材料帳（`material/`）。
+- `shared/`: 作品をまたいで使うもの。シリーズごとのパック（`series/`）、形式ごとの進め方（`forms/`）、私小説・エッセイの材料帳（`material/`）。
 - `.agent/skills/`: AIエージェント向けの共有Skill本体。
 - `.claude/skills/`, `.codex/skills/`, `.gemini/skills/`: 各AIツール向けのSkillプロキシ。
 - `.claude/commands/`: Claude系ツール向けのスラッシュコマンド。
@@ -53,6 +53,8 @@ AIエージェントを使った小説制作Project。`main` ブランチは、�
 7. 改稿時は `review/` のチェック結果を残す。
 
 ## AI Skill
+
+新しい作品を始めるときは、`.agent/skills/start-work/SKILL.md` を使う。「Muleシリーズの新作を書く」「エッセイの新作を書くよ」のように言うと、シリーズと形式に合わせて、`shared/` から要る文脈を読みこむ。
 
 対話しながら小説設計を固める場合は、`.agent/skills/novel-design-dialogue/SKILL.md` を使う。
 
