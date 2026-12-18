@@ -20,7 +20,7 @@
 - シリーズ: なし。形式: エッセイ。番号は 02（01 は「街に座る」、`essay/01` ブランチ）
 - ブランチ: 作業用の `claude/tender-galileo-md7t0o`（`main` から切ったもの）。`essay/02` への取り込み方は、作者が決める
 - 読んだもの（2026-12-18）: 標準のファイル、`shared/forms/essay.md`、`shared/material/` の全部、見本の 01 と 04
-- エッセイ01の題材のメモ（`essay/01` の `essays/01_machi_ni_suwaru_memo.md`）は、作者の許しを得て読んだ。原稿と試し書きは読んでいない
+- エッセイ01の題材のメモ（`essay/01` の `essays/01_machi_ni_suwaru_memo.md`）は、作者の許しを得て読んだ。原稿も、声の見本として読んだ（声の特徴は `project/style_guide.md`）。試し書きは読んでいない
 - メモのうち、作者から聞いたことを `shared/material/` に移した（膨らませて足したことと、調べたことは移していない）。この変更は `main` にも入れる必要がある
 - 題材は新しいものにする。文体はエッセイ01と揃える（作者の決定、2026-12-18）
 - 文体は `project/style_guide.md` に、`shared/forms/essay.md` の「文体」を写してある
