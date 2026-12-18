@@ -22,6 +22,7 @@
 - 読んだもの（2026-12-18）: 標準のファイル、`shared/forms/essay.md`、`shared/material/` の全部、見本の 01 と 04
 - エッセイ01の題材のメモ（`essay/01` の `essays/01_machi_ni_suwaru_memo.md`）は、作者の許しを得て読んだ。原稿と試し書きは読んでいない
 - メモのうち、作者から聞いたことを `shared/material/` に移した（膨らませて足したことと、調べたことは移していない）。この変更は `main` にも入れる必要がある
+- 題材は新しいものにする。文体はエッセイ01と揃える（作者の決定、2026-12-18）
 - 文体は `project/style_guide.md` に、`shared/forms/essay.md` の「文体」を写してある
 
 ## Next Actions
