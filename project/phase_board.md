@@ -4,31 +4,28 @@
 
 ## Current Phase
 
-Phase 1: 企画の固定
+エッセイ02: 題材の聞き取り（題材を対話で決める）
+
+小説の設計ゲートは使わない。進め方は `shared/forms/essay.md` の四段階。
+
+| 段階 | 内容 | 状態 |
+|---|---|---|
+| 1 | 題材を、対話で決める | 進行中（最初の問いを出した） |
+| 2 | 冒頭の数百字を試しに書いて、声を確かめる（`essays/trial/`） | 未着手 |
+| 3 | 本文を書く（`essays/02_題.md`） | 未着手 |
+| 4 | 書き手が読んで、直す | 未着手 |
 
 ## Resume Notes
 
-`main` は新作用の初期状態。これまでの作品は `novel/datacenter-hakai-keikaku`、`novel/nightingale`、`novel/yami-baito-bot` の各ブランチにある。新しい作品は `novel/<作品名>` のブランチを切って始める。
-
-## Phase Status
-
-| Phase | 内容 | 状態 |
-|---|---|---|
-| 1 | 企画の固定 | 未着手 |
-| 2 | 人物設計 | 未着手 |
-| 2.5 | 声の試し書き | 未着手 |
-| 2.7 | 序盤の先行執筆 | 未着手 |
-| 3 | 物語の核の設計 | 未着手 |
-| 4 | 世界観・考証設計 | 未着手 |
-| 5 | プロット設計 | 未着手 |
-| 6 | 執筆準備ゲート | 未着手 |
-| 7 | 本文執筆 | 未着手 |
-| 8 | 改稿 | 未着手 |
+- シリーズ: なし。形式: エッセイ。番号は 02（01 は「街に座る」、`essay/01` ブランチ）
+- ブランチ: 作業用の `claude/tender-galileo-md7t0o`（`main` から切ったもの）。`essay/02` への取り込み方は、作者が決める
+- 読んだもの（2026-12-18）: 標準のファイル、`shared/forms/essay.md`、`shared/material/` の全部、見本の 01 と 04
+- 読んでいないもの: エッセイ01の原稿、試し書き、題材のメモ（`essay/01` ブランチの `essays/`）
+- `shared/material/` は未記入。エッセイ01で聞いたことは、`essay/01` の題材のメモにだけあり、材料帳には入っていない
+- 文体は `project/style_guide.md` に、`shared/forms/essay.md` の「文体」を写してある
 
 ## Next Actions
 
-- `novel/<作品名>` のブランチを切る。
-- `project/base_style.md`、`reference/style_samples/`、`project/lessons.md` を読む。
-- `start-work` skill で始める。シリーズと形式に合わせて、`shared/` から要るものを読む。
-- `novel-design-dialogue` skill で企画対話を始め、`plan.md` を埋める。私小説は、聞き取り（Phase 0）から始める。
-- セッションを終える前に、このファイルと `project/design_snapshot.md` を更新し、プッシュする。
+- 作者の答えを受けて、題材を決める。聞いたことは `essays/02_題_memo.md` に、ほかの作品でも使えるものは `shared/material/` に書く
+- 題材が決まったら、冒頭の数百字を `essays/trial/` に書いて、声を確かめる
+- セッションを終える前に、このファイルと `project/design_snapshot.md` を更新し、プッシュする

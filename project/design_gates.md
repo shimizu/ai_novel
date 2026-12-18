@@ -95,6 +95,4 @@
 
 ## Current Status
 
-未着手。本文執筆は不可。
-
-現在は Phase 1「企画の固定」。`plan.md` の企画書を設計対話で埋めるところから始める。
+対象外。この作品はエッセイ（02）で、小説の設計ゲートは使わない（`shared/forms/essay.md`）。進み具合は `project/phase_board.md` に書く。
